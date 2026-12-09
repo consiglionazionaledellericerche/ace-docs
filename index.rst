@@ -10,3 +10,4 @@ ACE – Anagrafica Centralizzata
   scopo-del-modulo-ace.rst
   funzioni-di-amministrazione-configurazioni.rst
   funzionalità-di-ace.rst
+  cruscotto.rst
